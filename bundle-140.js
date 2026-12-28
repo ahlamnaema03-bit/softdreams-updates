@@ -5009,7 +5009,7 @@
   function updCheck() {
     var base = updFeed();
     if (!base) return Promise.resolve({ state: 'error', code: 'nofeed' });
-    return updFetch(base + 'manifest.json?t=' + Date.now(), false).then(function (txt) {
+    return updFetch(base + 'update.json?t=' + Date.now(), false).then(function (txt) {
       var m = null;
       try { m = JSON.parse(txt); } catch (e) { return { state: 'error', code: 'badjson' }; }
       if (!m || !Number(m.versionCode) || !m.bundle) return { state: 'error', code: 'badmanifest' };
