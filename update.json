@@ -1,9 +1,9 @@
 {
- "versionCode": 142,
- "versionName": "3.75",
- "bundle": "bundle-142-49bcc1a4.js",
- "sha256": "49bcc1a4c35aea58f92547da98cef05c905d013fa1af9578a5d26c483985f1b8",
- "bytes": 886747,
- "notes": "شاشة أعمار الديون: مين مديون لك ومن إمتى (لحد 30 و60 و90 يوم) للعملاء والموردين.",
+ "versionCode": 143,
+ "versionName": "3.76",
+ "bundle": "bundle-143-07220f1b.js",
+ "sha256": "07220f1b6f3e1a9a9a8356f0fab915701b045d78f8093a7a315ee69be7dad033",
+ "bytes": 894121,
+ "notes": "سجل تغييرات: كل تعديل على سعر أو تكلفة أو إعداد بيتسجل بمين وإمتى وقبل وبعد، وشاشة تدور فيها.",
  "minShell": 140
 }
