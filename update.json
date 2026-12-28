@@ -1,9 +1,9 @@
 {
  "versionCode": 140,
  "versionName": "3.73",
- "bundle": "bundle-140-a7e1d718.js",
- "sha256": "a7e1d7182aaf4e02a26314876b002943ab806d656f8a69d178b8ddf64ca5728b",
- "bytes": 871422,
+ "bundle": "bundle-140-7c0ab86e.js",
+ "sha256": "7c0ab86e3777e3e7c616130c5344d8a79e7b28967a580d99e9c5d9ac3ff09798",
+ "bytes": 872643,
  "notes": "تاريخ هجري جنب الميلادي في الشاشة الأولى، وتحديث البرنامج من جوه التطبيق من غير ملفات.",
  "minShell": 140
 }
