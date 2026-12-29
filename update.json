@@ -1,9 +1,9 @@
 {
- "versionCode": 161,
- "versionName": "3.94",
- "bundle": "bundle-161-f4187812.js",
- "sha256": "f4187812fb60efcdd12a1b9f7467756998093af9f2eb01db0c3473ad089fd176",
- "bytes": 899289,
- "notes": "استرجاع من ملف النسخة لو قاعدة البيانات ما ردّتش، ومحاولة فتح تانية قبل الرسالة",
- "minShell": 161
+ "versionCode": 163,
+ "versionName": "3.96",
+ "bundle": "bundle-163-17ba3479.js",
+ "sha256": "17ba34791935d885ac48f54f97b32e9881253f29d06ba9a138ae5dea197ba86e",
+ "bytes": 913370,
+ "notes": "إصلاح ذاتي للبيانات: نسخة كاملة جديدة من الأجزاء السليمة، والأصلية محفوظة",
+ "minShell": 163
 }
