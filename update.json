@@ -1,9 +1,9 @@
 {
- "versionCode": 154,
- "versionName": "3.87",
- "bundle": "bundle-154-1051a052.js",
- "sha256": "1051a052b9e0d09eadd9c486b2e01d0416360609af277d94a5b53dfc3d0085f1",
- "bytes": 879679,
- "notes": "التباين اتظبط: كل النصوص بقت مقروءة على خلفياتها.",
+ "versionCode": 155,
+ "versionName": "3.88",
+ "bundle": "bundle-155-55482ff2.js",
+ "sha256": "55482ff2b521fd8854ca652b6421c58ad1c238b23fb98a5551f26e9bfffa5237",
+ "bytes": 886133,
+ "notes": "إصلاح مهم: إضافة صنف للفاتورة اشتغلت تاني، وهينت التاريخ بقى مقروء.",
  "minShell": 150
 }
