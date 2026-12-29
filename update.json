@@ -1,9 +1,9 @@
 {
- "versionCode": 153,
- "versionName": "3.86",
- "bundle": "bundle-153-10cfa04b.js",
- "sha256": "10cfa04b2a23f45c988fa987356a04e801be9a3e5afead13f8efe51b6e9e96a2",
- "bytes": 878406,
- "notes": "أزرار أوضح للمس، والشيتات بتتقرا صح لقارئ الشاشة، وأرقام الفواتير والباركود بتظهر صح جوه العربي.",
+ "versionCode": 154,
+ "versionName": "3.87",
+ "bundle": "bundle-154-1051a052.js",
+ "sha256": "1051a052b9e0d09eadd9c486b2e01d0416360609af277d94a5b53dfc3d0085f1",
+ "bytes": 879679,
+ "notes": "التباين اتظبط: كل النصوص بقت مقروءة على خلفياتها.",
  "minShell": 150
 }
