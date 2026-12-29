@@ -1,9 +1,9 @@
 {
- "versionCode": 157,
- "versionName": "3.90",
- "bundle": "bundle-157-688a129e.js",
- "sha256": "688a129e2b02368a571628c8220ad210d1ffe113189e60eb5f0cc61f01d04dc7",
- "bytes": 887177,
- "notes": "التحديث بقى ينزل فعلًا على الموبايل — ده اللي كان بيمنعه.",
- "minShell": 157
+ "versionCode": 158,
+ "versionName": "3.91",
+ "bundle": "bundle-158-21bf304b.js",
+ "sha256": "21bf304b07f6bb27ba7620685105b0b07a46eb6e6accf7483018fdfd34adc237",
+ "bytes": 888465,
+ "notes": "إصلاح فتح البرنامج على دفتر كبير — مايتوقفش على أي حقل.",
+ "minShell": 158
 }
