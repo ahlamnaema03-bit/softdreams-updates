@@ -1,9 +1,9 @@
 {
- "versionCode": 149,
- "versionName": "3.82",
- "bundle": "bundle-149-74ec07cf.js",
- "sha256": "74ec07cfb5c3fc350256ad02edef4a0646b10a64b932f63467c3f094781fc1d4",
- "bytes": 902269,
- "notes": "إصلاح سبب الشاشة الحمرا: إصلاح البيانات التلقائي بقى ما يوقفش البرنامج",
- "minShell": 149
+ "versionCode": 150,
+ "versionName": "3.83",
+ "bundle": "bundle-150-5ecba4da.js",
+ "sha256": "5ecba4daa1a444a4c97d8e2389570397c466db05baf8811a9b8bbb56548d8e3a",
+ "bytes": 908309,
+ "notes": "النسخة الزرقا على كل الشاشات، والفاتورة المطبوعة بقت أزرق.",
+ "minShell": 150
 }
