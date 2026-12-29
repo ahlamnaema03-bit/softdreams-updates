@@ -1,9 +1,9 @@
 {
- "versionCode": 155,
- "versionName": "3.88",
- "bundle": "bundle-155-55482ff2.js",
- "sha256": "55482ff2b521fd8854ca652b6421c58ad1c238b23fb98a5551f26e9bfffa5237",
- "bytes": 886133,
- "notes": "إصلاح مهم: إضافة صنف للفاتورة اشتغلت تاني، وهينت التاريخ بقى مقروء.",
+ "versionCode": 156,
+ "versionName": "3.89",
+ "bundle": "bundle-156-b2fe9e99.js",
+ "sha256": "b2fe9e99b723c0f225fd40927fa7818ce54f9b89bcc253e801c12f94ea4a63fd",
+ "bytes": 886520,
+ "notes": "عزل النصوص اللاتينية جوه العربي، ومفيش نص مختلط بيتقلب.",
  "minShell": 150
 }
