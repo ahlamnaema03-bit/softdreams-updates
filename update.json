@@ -1,9 +1,9 @@
 {
- "versionCode": 158,
- "versionName": "3.91",
- "bundle": "bundle-158-21bf304b.js",
- "sha256": "21bf304b07f6bb27ba7620685105b0b07a46eb6e6accf7483018fdfd34adc237",
- "bytes": 888465,
- "notes": "إصلاح فتح البرنامج على دفتر كبير — مايتوقفش على أي حقل.",
- "minShell": 158
+ "versionCode": 159,
+ "versionName": "3.92",
+ "bundle": "bundle-159-e409d4f6.js",
+ "sha256": "e409d4f627954209d0f0f4a9c46d626d6cbbc53eab40628e88d56232999ed7ef",
+ "bytes": 893236,
+ "notes": "وضع آمن: لو قراءة الكتب علّقت، البرنامج بيفتح بالكتب ويكمّل شغل",
+ "minShell": 159
 }
