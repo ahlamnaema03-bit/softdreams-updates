@@ -1,9 +1,9 @@
 {
- "versionCode": 156,
- "versionName": "3.89",
- "bundle": "bundle-156-b2fe9e99.js",
- "sha256": "b2fe9e99b723c0f225fd40927fa7818ce54f9b89bcc253e801c12f94ea4a63fd",
- "bytes": 886520,
- "notes": "عزل النصوص اللاتينية جوه العربي، ومفيش نص مختلط بيتقلب.",
- "minShell": 150
+ "versionCode": 157,
+ "versionName": "3.90",
+ "bundle": "bundle-157-688a129e.js",
+ "sha256": "688a129e2b02368a571628c8220ad210d1ffe113189e60eb5f0cc61f01d04dc7",
+ "bytes": 887177,
+ "notes": "التحديث بقى ينزل فعلًا على الموبايل — ده اللي كان بيمنعه.",
+ "minShell": 157
 }
