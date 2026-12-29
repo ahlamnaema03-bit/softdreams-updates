@@ -1,9 +1,9 @@
 {
- "versionCode": 159,
- "versionName": "3.92",
- "bundle": "bundle-159-e409d4f6.js",
- "sha256": "e409d4f627954209d0f0f4a9c46d626d6cbbc53eab40628e88d56232999ed7ef",
- "bytes": 893236,
- "notes": "وضع آمن: لو قراءة الكتب علّقت، البرنامج بيفتح بالكتب ويكمّل شغل",
- "minShell": 159
+ "versionCode": 161,
+ "versionName": "3.94",
+ "bundle": "bundle-161-f4187812.js",
+ "sha256": "f4187812fb60efcdd12a1b9f7467756998093af9f2eb01db0c3473ad089fd176",
+ "bytes": 899289,
+ "notes": "استرجاع من ملف النسخة لو قاعدة البيانات ما ردّتش، ومحاولة فتح تانية قبل الرسالة",
+ "minShell": 161
 }
