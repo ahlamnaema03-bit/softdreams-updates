@@ -1,9 +1,9 @@
 {
- "versionCode": 150,
- "versionName": "3.83",
- "bundle": "bundle-150-5ecba4da.js",
- "sha256": "5ecba4daa1a444a4c97d8e2389570397c466db05baf8811a9b8bbb56548d8e3a",
- "bytes": 908309,
- "notes": "النسخة الزرقا على كل الشاشات، والفاتورة المطبوعة بقت أزرق.",
+ "versionCode": 151,
+ "versionName": "3.84",
+ "bundle": "bundle-151-90714ae1.js",
+ "sha256": "90714ae18bfb8c0c524a9b086f2420e0a26aa114c7259bb2dcaef545334dff46",
+ "bytes": 994549,
+ "notes": "الأصناف والعملاء بيفتحوا على طول مهما كان عددهم، ورقم النسخة بقى في مكان واحد.",
  "minShell": 150
 }
